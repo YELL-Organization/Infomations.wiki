@@ -14,3 +14,6 @@
     - amplify codegenを実行
       - /src/graphql/mutation.tsや/src/graphql/queries.tsが更新される
       - あとは、生成されたmutationファイルやqueriesファイルを使ってAPIを利用するだけ
+
+## 参考
+- https://docs.amplify.aws/lib/graphqlapi/getting-started/q/platform/js/
